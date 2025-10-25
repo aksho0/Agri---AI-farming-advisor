@@ -1,20 +1,13 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+<div align="center"> <h1><b>🌾 AgriNetra – AI Farming Advisor</b></h1> <h3><i>"The Eye of Agriculture – Empowering Indian Farmers with AI"</i></h3> <br>
+
+<a href="https://react.dev/"><img src="https://img.shields.io/badge/Made%20with-React-blue?logo=react" alt="React Badge"></a>
+<a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?logo=typescript&logoColor=white" alt="TypeScript Badge"></a>
+<a href="https://vitejs.dev/"><img src="https://img.shields.io/badge/Vite-%23646CFF.svg?logo=vite&logoColor=white" alt="Vite Badge"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License"></a>
+<a href="https://ai.google/"><img src="https://img.shields.io/badge/Powered%20by-Gemini%20AI-blueviolet?logo=google" alt="Gemini AI Badge"></a>
+
+</div> <hr> <h2><b>🌱 The Story Behind AgriNetra</b></h2> <p> Indian farmers often face unpredictable weather, market fluctuations, and limited access to expert advice. That’s where <b>AgriNetra</b> steps in — an AI-powered farming assistant that listens, learns, and guides farmers toward better yields and smarter practices. </p> <p><i>Imagine a farmer asking:</i></p> <ul> <li><b>“Which fertilizer should I use for my soil?”</b></li> <li><b>“Is there any pest alert for my region?”</b></li> <li><b>“What are today’s mandi (market) prices for wheat?”</b></li> </ul> <p>AgriNetra answers all that and more — in the farmer’s own language.</p> <hr> <h2><b>🚀 Features</b></h2> <ul> <li><b>AI Smart Advisor:</b> Get instant, intelligent answers for crop care, fertilizers, and pest control.</li> <li><b>Weather Insights:</b> Plan ahead with up-to-date forecasts for your region.</li> <li><b>Market Price Tracker:</b> Stay updated with live mandi prices using real-time data.</li> <li><b>Crop & Soil Analysis:</b> Get insights to enhance your yield using smart data patterns.</li> <li><b>Fertilizer & Pest Datasets:</b> Region-specific, AI-backed recommendations.</li> <li><b>Government Schemes:</b> Explore schemes and subsidies that benefit Indian farmers.</li> <li><b>Image Analysis (Coming Soon):</b> Detect crop diseases using image recognition.</li> <li><b>Offline Mode & Notifications:</b> Stay informed even with poor connectivity.</li> <li><b>Multi-Language Support:</b> Available in regional languages for accessibility.</li> </ul> <hr> <h2><b>🛠️ Tech Stack</b></h2> <div align="center"> <table> <tr><th>Category</th><th>Technologies</th></tr> <tr><td><b>Frontend</b></td><td>React, TypeScript, Vite</td></tr> <tr><td><b>AI Integration</b></td><td>Google Gemini API</td></tr> <tr><td><b>Data Handling</b></td><td>Custom Services, Local Storage, API Fetching</td></tr> <tr><td><b>UI/UX</b></td><td>Custom Components, Responsive Layout</td></tr> <tr><td><b>State Management</b></td><td>React Hooks</td></tr> </table> </div> <hr> <h2><b>⚙️ Installation & Setup</b></h2> <p><b>Follow these steps to run AgriNetra locally:</b></p> <pre> # 1. Clone the repository git clone https://github.com/&lt;your-username&gt;/AgriNetra-AI-Farming-Advisor.git # 2. Navigate into the project directory cd AgriNetra-AI-Farming-Advisor # 3. Install dependencies npm install # 4. Create a .env.local file and add your Gemini API key: VITE_GEMINI_API_KEY=your_api_key_here # 5. Start the development server npm run dev </pre> <p>Your local version will be live at <b>http://localhost:5173</b></p> <hr> <h2><b>🌍 Vision</b></h2> <p> AgriNetra aims to <b>empower farmers</b> through AI — turning data into decisions, and decisions into prosperity. It’s more than an app — it’s a movement toward sustainable, data-driven agriculture. </p> <hr> <h2><b>💡 Future Enhancements</b></h2> <ul> <li>Crop disease detection using image analysis</li> <li>Personalized farm dashboards</li> <li>Predictive yield analytics</li> <li>Community support forum for farmers</li> <li>Voice-based interaction for accessibility</li> </ul> <hr> <h2><b>🤝 Contributing</b></h2> <p>Want to help AgriNetra grow? Fork the repo, add your improvements, and submit a pull request.</p> <pre> # Contribution Steps 1. Fork this repository 2. Create a new branch (feature-branch) 3. Commit your changes 4. Push to your branch 5. Open a Pull Request </pre> <hr> <h2><b>🪙 License</b></h2> <p>This project is open-source and available under the <b>MIT License</b>.</p> <hr> <div align="center"> <h2><b>💚 Built with Purpose</b></h2> <p><i>“AgriNetra isn’t just about farming. It’s about giving farmers the vision to see their fields in a new light.”</i></p>
+
+<b>Made with ❤️ by Akshita and the power of AI 🌿</b>
+
 </div>
-
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/drive/1jqS6Uq6S60SojY2nOSOrKaFVhyb-9Noo
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
